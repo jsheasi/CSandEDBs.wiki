@@ -1,19 +1,20 @@
 
 ## Time in the Office
 
-## Getting Office Keys / Building Access 
+* [Getting Office Keys / Building Access](https://github.com/jsheasi/CSandEDBs/wiki/Getting-Office-Keys-and-Building-Access) 
 
-## PI/Student Meetings
+* [PI/Student Meetings](https://github.com/jsheasi/CSandEDBs/wiki/One-on-One-Meetings)
 
-## Group Meetings
+* [Group Meetings](https://github.com/jsheasi/CSandEDBs/wiki/Group-Meetings)
 
-## Attending Seminars
+* [Seminars](https://github.com/jsheasi/CSandEDBs/wiki/Seminars)
 
-## Taking Classes
+* [Classes](https://github.com/jsheasi/CSandEDBs/wiki/Classes)
 
-## Grants
+* [Grants](https://github.com/jsheasi/CSandEDBs/wiki/Grants)
 
-## Writing Papers
+* [Papers](https://github.com/jsheasi/CSandEDBs/wiki/Papers)
 
-## Conferences and Traveling 
+* [Conferences](https://github.com/jsheasi/CSandEDBs/wiki/Conferences)
 
+* [Reimbursements](https://github.com/jsheasi/CSandEDBs/wiki/Reimbursements)
