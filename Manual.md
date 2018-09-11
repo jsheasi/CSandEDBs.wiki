@@ -2,5 +2,9 @@ We've compiled this employee manual so you will be fully aware of all rules and 
 
 Additionally, we have advice on [Fellowships](https://github.com/jsheasi/CSandEDBs/wiki/Fellowships), including a table of the more common fellowships and their eligibility criteria, some advice on essays, and a database of successful essays. 
 
+## Sections
 
+[General Rules](https://github.com/jsheasi/CSandEDBs/wiki/General-Rules)
+
+[Fellowships](https://github.com/jsheasi/CSandEDBs/wiki/Fellowships)
 
