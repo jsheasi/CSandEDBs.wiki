@@ -14,7 +14,8 @@ The following sources include seminal papers in the field that every electronic 
 
 * [How to Choose a Good Scientific Problem](https://www.cell.com/action/showPdf?pii=S1097-2765%2809%2900641-8)
 
-* [The Unreasonable Effectiveness of Mathematics in the Physical Sciences](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cpa.3160130102)
+* [Defensive Scientific Writing](http://nanotheory.lbl.gov/people/images/defensive_writing.pdf)
 
+* [The Unreasonable Effectiveness of Mathematics in the Physical Sciences](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cpa.3160130102)
 
 
