@@ -19,7 +19,7 @@ A prized hunting dog that has sniffed out everything from badgers to weasels, Sn
 Aero McFly is a stylish hound. She grew up in Shibuya, Tokyo, where she learned there is more to shoes than chewing. Currently dabbling in sandals, Aero finds chunky lines and bright colors especially salivating and aspires to chew down the barrier between open toed shoes and high fashion. 
 
 
-### Ralphy Boy
+### Ralphy Boy - Chief Napping Officer
 
 ![Ralphy Boy](http://i.imgur.com/IABY6aI.jpg) 
 
