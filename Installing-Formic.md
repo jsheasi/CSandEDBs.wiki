@@ -1,5 +1,7 @@
 How to compile formic on your local machine:
 
+## This is most likely outdated, but this kind of thing would be useful for new students.
+
 
 
 ### Step 1:
