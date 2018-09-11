@@ -4,7 +4,7 @@ The following sources include seminal papers in the field that every electronic 
 
 * Szabo and Ostlund, Modern Electronic Structure Theory, Ch. 1-3 
 
-* [CCSD(T)](https://ac.els-cdn.com/S0009261489873956/1-s2.0-S0009261489873956-main.pdf?_tid=4924a980-9398-4d77-a559-09ac14d1ad13&acdnat=1536641731_51527e5bbeb87708ee8e95b0d20da069)
+* [CCSD(T) - The "Gold Standard"](https://ac.els-cdn.com/S0009261489873956/1-s2.0-S0009261489873956-main.pdf?_tid=4924a980-9398-4d77-a559-09ac14d1ad13&acdnat=1536641731_51527e5bbeb87708ee8e95b0d20da069)
 
 
 
@@ -17,6 +17,5 @@ The following sources include seminal papers in the field that every electronic 
 * [Defensive Scientific Writing](http://nanotheory.lbl.gov/people/images/defensive_writing.pdf)
 
 * [The Unreasonable Effectiveness of Mathematics in the Physical Sciences](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cpa.3160130102)
-
 
 
