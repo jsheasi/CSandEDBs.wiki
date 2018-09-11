@@ -32,5 +32,5 @@ Ralphy Boy was not always a good boy. Sleepless nights plagued by restless legs 
 
 ![Dorko](http://i.imgur.com/w35wj4T.jpg)
 
-Eh...
+He reminds us too much of that IT guy from Jurassic Park, and honestly... let's just say we are accepting resumes. If your grandson fixed your printer once, please have him give us a call.
 
