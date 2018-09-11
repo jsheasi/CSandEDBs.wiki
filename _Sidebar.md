@@ -6,6 +6,6 @@
 
 * [Mathematics](https://github.com/jsheasi/CSandEDBs/wiki/Mathematics) 
 
- * [Krylov Subspaces](https://github.com/jsheasi/CSandEDBs/wiki/Krylov-Subspaces)
+  * [Krylov Subspaces](https://github.com/jsheasi/CSandEDBs/wiki/Krylov-Subspaces)
 
 * [Manual](https://github.com/jsheasi/CSandEDBs/wiki/Manual)
