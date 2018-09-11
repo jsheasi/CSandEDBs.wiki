@@ -4,13 +4,12 @@ Understanding several topics in mathematics and electronic structure theory is c
 
 # Electronic Structure Notes
 
-* [ESMF]
+* [ESMF](https://github.com/jsheasi/CSandEDBs/wiki/Notes-ESMF)
 
-* [DFT and TD-DFT]
+* [DFT and TD-DFT](https://github.com/jsheasi/CSandEDBs/wiki/Notes-DFT)
 
 
 # Mathematics
 
-* [Krylov Subspace Methods]
-
+* [Krylov Subspace Methods](https://github.com/jsheasi/CSandEDBs/wiki/Notes-Krylov-Subspace-Methods)
 
