@@ -2,3 +2,5 @@ Understanding several mathematical topics is crucial to the development of dog b
 
 ![Daisy, our Lab](https://i.imgur.com/h6iMarr.jpg)
 
+
+
