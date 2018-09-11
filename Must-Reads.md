@@ -10,13 +10,14 @@ The following sources include seminal papers in the field that every electronic 
 
 ## General
 
-* [The Importance of Stupidity in Research by Martin A. Schwartz](http://jcs.biologists.org/content/joces/121/11/1771.full.pdf)
+* [The Importance of Stupidity in Research](http://jcs.biologists.org/content/joces/121/11/1771.full.pdf) 
+by Martin A. Schwartz
 
-* [How to Choose a Good Scientific Problem by Uri Alon](https://www.cell.com/action/showPdf?pii=S1097-2765%2809%2900641-8)
+* [How to Choose a Good Scientific Problem](https://www.cell.com/action/showPdf?pii=S1097-2765%2809%2900641-8)
+by Uri Alon
 
-* [The Unreasonable Effectiveness of Mathematics in the Physical Sciences by Eugene P. Wigner](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cpa.3160130102)
-
-
+* [The Unreasonable Effectiveness of Mathematics in the Physical Sciences](https://onlinelibrary.wiley.com/doi/epdf/10.1002/cpa.3160130102)
+by Eugene P. Wigner
 
 
 
