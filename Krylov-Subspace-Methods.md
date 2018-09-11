@@ -32,4 +32,3 @@ One main class of these are those which can solve the problem
 for which Krylov subspace methods are particularly well-suited to solve. 
 
 ## Krylov Subspace Methods
-
