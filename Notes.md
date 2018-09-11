@@ -12,6 +12,8 @@ Understanding several topics in mathematics and electronic structure theory is c
 
 * [DFT and TD-DFT](https://github.com/jsheasi/CSandEDBs/wiki/Density-Functional-Theory)
 
+* [GW Theory](https://github.com/jsheasi/CSandEDBs/wiki/GW)
+
 * [ESMF](https://github.com/jsheasi/CSandEDBs/wiki/Excited-State-Mean-Field-Theory)
 
 * [QMC](https://github.com/jsheasi/CSandEDBs/wiki/Quantum-Monte-Carlo)
@@ -21,4 +23,10 @@ Understanding several topics in mathematics and electronic structure theory is c
 * [Krylov Subspace Methods](https://github.com/jsheasi/CSandEDBs/wiki/Krylov-Subspace-Methods)
 
 * [DIIS](https://github.com/jsheasi/CSandEDBs/wiki/DIIS)
+
+# Physics
+
+* [Solids and Band Gaps](https://github.com/jsheasi/CSandEDBs/wiki/Solids-and-Band-Gaps)
+
+* [Superconductivity](https://github.com/jsheasi/CSandEDBs/wiki/Superconductivity)
 
