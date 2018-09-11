@@ -14,7 +14,6 @@ Beta-carotene is an orangey-red molecule that is a precursor to Vitamin A. It al
 The chemical formula is C<sub>40</sub>H<sub>56</sub>, so the CIS wave function would be:
 
 ![](https://latex.codecogs.com/gif.latex?|&space;\psi_{CIS}&space;\rangle&space;=&space;\sum_i^{N_{occ}}&space;\sum_a^{N_{vir}}&space;c_{ia}&space;|&space;\phi_{i}^a&space;\rangle)
-
-
+where if we are using spin orbitals, Nocc ≈ 300, and Nvir ≈ 3700. Therefore, there are about 300x3700 variables in the vector {c}. 
 
 
