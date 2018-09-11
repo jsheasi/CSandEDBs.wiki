@@ -1,4 +1,3 @@
-# Expectations
 
 ## Time in the Office
 
