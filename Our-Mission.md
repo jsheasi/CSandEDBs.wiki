@@ -4,3 +4,4 @@ Our mission here is to provide our clients with three incredibly vital products:
 
 We believe to truly create peace on Earth, we must ensure that our products are ethically sourced, recyclable, and compostable. 
 
+![](https://i.imgur.com/aghACC6.png)
