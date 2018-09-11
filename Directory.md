@@ -5,7 +5,7 @@
 ### Pugsly Pupperton - Chief Barksecutive Officer
 ![Pugsly Pupperton](https://i.imgur.com/7AabPLj.gif)
 
-Puggsly grew up in a cozy suburb and is particularly passionate about stupid companies. He always dreamed of having his own stupid company, but felt like he was constantly barking up the wrong tree. However, after attending Harvard Business School, Pugsly dreamed up a wonderful organization dedicated to providing the world with beautiful scents, fashionable feet, and supportive beds for dogs. Now, Candles and Sandals and Ergonomic Dog Beds is a thriving, yet stupid, company that no one can actually believe exists. 
+Pugsly grew up in a cozy suburb and is particularly passionate about stupid companies. He always dreamed of having his own stupid company, but felt like he was constantly barking up the wrong tree. However, after attending Harvard Business School, Pugsly dreamed up a wonderful organization dedicated to providing the world with beautiful scents, fashionable feet, and supportive beds for dogs. Now, Candles and Sandals and Ergonomic Dog Beds is a thriving, yet stupid, company that no one can actually believe exists. 
 
 ### Snoopy Buckarooni - Chief Smelling Officer
 ![Snoopy Buckarooni](https://i.imgur.com/M6ToFfX.jpg)
