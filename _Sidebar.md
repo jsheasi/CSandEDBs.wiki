@@ -8,8 +8,6 @@
 
   * [General Rules](https://github.com/jsheasi/CSandEDBs/wiki/General-Rules)
 
-  %* [Fellowships](https://github.com/jsheasi/CSandEDBs/wiki/Fellowships)
-
 * [Software](https://github.com/jsheasi/CSandEDBs/wiki/Software)
 
 * [Notes](https://github.com/jsheasi/CSandEDBs/wiki/Notes) 
