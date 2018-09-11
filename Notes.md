@@ -19,3 +19,6 @@ Understanding several topics in mathematics and electronic structure theory is c
 # Mathematics
 
 * [Krylov Subspace Methods](https://github.com/jsheasi/CSandEDBs/wiki/Krylov-Subspace-Methods)
+
+* [DIIS](https://github.com/jsheasi/CSandEDBs/wiki/DIIS)
+
