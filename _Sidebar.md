@@ -1,10 +1,11 @@
-[Home](https://github.com/jsheasi/CSandEDBs/wiki)
+[* Home](https://github.com/jsheasi/CSandEDBs/wiki)
 
-[Mission Statement](https://github.com/jsheasi/CSandEDBs/wiki/Mathematics) 
+[* Our Mission](https://github.com/jsheasi/CSandEDBs/wiki/Our-Mission)
 
-Directory
+[* Directory](https://github.com/jsheasi/CSandEDBs/wiki/Directory)
 
-Manual
+[* Mathematics](https://github.com/jsheasi/CSandEDBs/wiki/Mathematics) 
+[** Krylov Subspaces](https://github.com/jsheasi/CSandEDBs/wiki/Krylov-Subspaces)
 
-Mathematics
-* Krylov Subspaces
+[* Manual](https://github.com/jsheasi/CSandEDBs/wiki/Manual)
+
