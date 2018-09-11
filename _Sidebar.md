@@ -1,6 +1,6 @@
 [Home](https://github.com/jsheasi/CSandEDBs/wiki)
 
-Mission Statement 
+[Mission Statement](https://github.com/jsheasi/CSandEDBs/wiki/Mathematics) 
 
 Directory
 
