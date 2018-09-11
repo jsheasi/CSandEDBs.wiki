@@ -4,9 +4,15 @@ Understanding several topics in mathematics and electronic structure theory is c
 
 # Electronic Structure Notes
 
-* [ESMF](https://github.com/jsheasi/CSandEDBs/wiki/Excited-State-Mean-Field-Theory)
+* [Variational Principles](https://github.com/jsheasi/CSandEDBs/wiki/Variational-Principles)
+
+* [Jastrow Factors](https://github.com/jsheasi/CSandEDBs/wiki/Jastrows)
+
+* [Coupled Cluster Theory](https://github.com/jsheasi/CSandEDBs/wiki/Coupled-Cluster)
 
 * [DFT and TD-DFT](https://github.com/jsheasi/CSandEDBs/wiki/Density-Functional-Theory)
+
+* [ESMF](https://github.com/jsheasi/CSandEDBs/wiki/Excited-State-Mean-Field-Theory)
 
 * [QMC](https://github.com/jsheasi/CSandEDBs/wiki/Quantum-Monte-Carlo)
 
