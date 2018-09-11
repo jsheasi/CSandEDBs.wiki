@@ -14,4 +14,4 @@
 
 * [Notes](https://github.com/jsheasi/CSandEDBs/wiki/Notes) 
 
-* [Must Read Papers](https://github.com/jsheasi/CSandEDBs/wiki/Must-Reads)
+* [Must Reads](https://github.com/jsheasi/CSandEDBs/wiki/Must-Reads)
