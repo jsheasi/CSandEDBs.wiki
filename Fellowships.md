@@ -5,6 +5,6 @@
 | CGSF      | 1st       | No idea       | 800 | Personal Statement |
 
 
-* Essay Advice
+* [Essay Advice](https://github.com/jsheasi/CSandEDBs/wiki/Fellowship-Essay-Advice)
 
-* Essay Databank
+* [Essay Databank](https://github.com/jsheasi/CSandEDBs/wiki/Fellowship-Essay-Database)
