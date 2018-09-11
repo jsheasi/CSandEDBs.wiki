@@ -6,31 +6,12 @@
 
 * [Mathematics](https://github.com/jsheasi/CSandEDBs/wiki/Mathematics) 
 
-  * [Krylov Subspaces](https://github.com/jsheasi/CSandEDBs/wiki/Krylov-Subspaces)
-
-
-
 * [Manual](https://github.com/jsheasi/CSandEDBs/wiki/Manual)
 
   * [General Rules](https://github.com/jsheasi/CSandEDBs/wiki/General-Rules)
 
   * [Fellowships](https://github.com/jsheasi/CSandEDBs/wiki/Fellowships)
 
-    * [Advice](https://github.com/jsheasi/CSandEDBs/wiki/Fellowship-Essay-Advice)
-
-    * [Essay Database](https://github.com/jsheasi/CSandEDBs/wiki/Fellowship-Essay-Database)
-
-* [Software]
-
-  * [formic]
-
-  * [QMCPACK]
-
-  * [ESMF]
-
-    * [Tensorflow]
-
-  
-
-* [Must Read Papers]
-
+* [Software](https://github.com/jsheasi/CSandEDBs/wiki/Software)
+ 
+* [Must Read Papers](https://github.com/jsheasi/CSandEDBs/wiki/Must-Read-Papers)
