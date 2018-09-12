@@ -1,4 +1,11 @@
 
+
+
+
+Alternatively, since GitHub doesn't have LaTex, we could link to [Overleaf Documents.](https://v2.overleaf.com/read/xrktmyrtnjvs)
+
+
+
 ##### by Jacki Shea
 
 ## Motivation
