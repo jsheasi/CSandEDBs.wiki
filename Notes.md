@@ -28,3 +28,9 @@ The topic summaries included here are by no means an inclusive list of things yo
 
 * [Superconductivity](https://github.com/jsheasi/CSandEDBs/wiki/Superconductivity)
 
+# Computer Science
+
+* [Automatic Differentiation](https://github.com/jsheasi/CSandEDBs/wiki/Automatic-Differentiation)
+
+* [Neural Networks](https://github.com/jsheasi/CSandEDBs/wiki/Neural-Networks)
+
