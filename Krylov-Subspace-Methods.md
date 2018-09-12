@@ -2,7 +2,7 @@
 
 
 
-Alternatively, since GitHub doesn't have LaTex, we could link to [Overleaf Documents.](https://v2.overleaf.com/read/xrktmyrtnjvs)
+Alternatively, since GitHub doesn't have LaTex, we could link to [Overleaf Documents.](https://v2.overleaf.com/read/xrktmyrtnjvs) If the GitHub is private, then we could share the links where everyone would be able to edit. This one right now is only writable by me since this wiki is public.
 
 
 
