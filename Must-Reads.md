@@ -6,6 +6,7 @@ The following sources include seminal papers in the field that every electronic 
 
 * [CCSD(T) - The "Gold Standard"](https://ac.els-cdn.com/S0009261489873956/1-s2.0-S0009261489873956-main.pdf?_tid=4924a980-9398-4d77-a559-09ac14d1ad13&acdnat=1536641731_51527e5bbeb87708ee8e95b0d20da069)
 
+* [EOM-CCSD - The Other "Gold Standard"](http://www.chem.purdue.edu/slipchenko/courses/chem673/files/papers/krylov_eom_feature.pdf)
 
 
 ## General
